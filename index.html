@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Registration Form</h1>
+
+    <!-- Success Message -->
+    <p id="successMessage"></p>
+
+    <form id="studentForm">
+
+        <input type="text" id="name" placeholder="Student Name" required>
+
+        <input type="text" id="rollNo" placeholder="Roll Number" required>
+
+        <input type="number" id="age" placeholder="Age" required>
+
+        <input type="text" id="studentClass" placeholder="Class" required>
+
+        <select id="gender" required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <input type="email" id="email" placeholder="Email" required>
+
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+
+        <textarea id="address" placeholder="Address"></textarea>
+
+        <button type="submit" id="submitBtn">
+            Add Student
+        </button>
+
+    </form>
+
+    <!-- Total Students -->
+    <h2>Total Students :
+        <span id="totalStudents">0</span>
+    </h2>
+
+    <!-- Search -->
+    <input type="text" id="search" placeholder="🔍 Search Student">
+
+    <!-- Student Not Found -->
+    <p id="message"></p>
+
+    <h2>📋 Student Dashboard</h2>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll No</th>
+                <th>Class</th>
+                <th>Age</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
